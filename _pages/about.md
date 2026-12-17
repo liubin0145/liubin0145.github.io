@@ -65,8 +65,37 @@ redirect_from:
           <li><a href="{{ '/files/low_rank.pdf' | relative_url }}">Dynamic low-rank matrix recovery</a> <span>JASA · Under Major Revision</span></li>
           <li><a href="{{ '/files/DP_Graph_liu-0810.pdf' | relative_url }}">Structural breaks in dynamic networks</a> <span>JBES · Under First-Round Review</span></li>
         </ul>
+        <p class="research-home__links"><a href="#algorithm-scalability">See how runtime scales</a></p>
       </article>
     </div>
+
+    <section class="research-home__scaling" id="algorithm-scalability" aria-labelledby="scalability-title">
+      <h3 id="scalability-title">How does runtime scale? <span lang="zh-Hans">计算可扩展性</span></h3>
+
+      <article class="research-home__scaling-study">
+        <h4>LR-PGA · Dynamic low-rank matrix recovery</h4>
+        <p>As sample size grows, the gap in mean runtime widens in both simulation settings. With 3,000 observations in compressed sensing, LR-PGA took <strong>17.5 seconds</strong> and the exhaustive two-step baseline running on 64 workers took <strong>480.9 seconds</strong>.</p>
+        <figure class="research-home__figure">
+          <a href="{{ '/files/low_rank.pdf' | relative_url }}#page=29" aria-label="Read the original LR-PGA runtime tables in the JASA manuscript">
+            <img src="{{ '/images/research/lr-pga-runtime.png' | relative_url }}" width="1500" height="704" loading="lazy"
+              alt="LR-PGA and exhaustive two-step runtime at increasing sample sizes. LR-PGA stays below the baseline in both compressed sensing and multiresponse regression.">
+          </a>
+          <figcaption>JASA manuscript, Tables 3 and 4. Matrix dimensions are fixed within each panel. The vertical axes are logarithmic.</figcaption>
+        </figure>
+      </article>
+
+      <article class="research-home__scaling-study">
+        <h4>GRIP-Net · High-dimensional network change points</h4>
+        <p>GRIP-Net had the lowest mean runtime across the tested grids. Its runtime changed modestly as the sample size rose from <strong>400 to 1,200</strong> or the change-point count rose from <strong>2 to 10</strong>. The advantage persisted as network dimension increased from <strong>50 to 400</strong>.</p>
+        <figure class="research-home__figure">
+          <a href="{{ '/files/DP_Graph_liu-0810.pdf' | relative_url }}#page=31" aria-label="Read Figure 3 and the simulation settings in the JBES manuscript">
+            <img src="{{ '/images/research/grip-net-runtime.png' | relative_url }}" width="1120" height="417" loading="lazy"
+              alt="Three log-scale runtime comparisons of GRIP-Net, changepointsHD, and OBS as sample size, network dimension, and the number of change points increase.">
+          </a>
+          <figcaption>JBES manuscript, Figure 3. Each panel varies one factor. Points and error bars show means and standard deviations from 10 replications with fixed tuning parameters.</figcaption>
+        </figure>
+      </article>
+    </section>
   </section>
 
   <section class="research-home__section" id="case-studies" aria-labelledby="case-studies-title">

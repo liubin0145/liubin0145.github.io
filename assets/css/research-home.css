@@ -263,7 +263,7 @@
 }
 
 .research-home__scaling-study .research-home__figure {
-  max-width: 57rem;
+  width: min(86%, 36rem);
   margin: .85rem auto 0;
 }
 

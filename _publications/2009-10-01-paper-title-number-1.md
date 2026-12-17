@@ -30,7 +30,7 @@ Additive Computational Cost in Low-Rank Matrices](https://liubin0145.github.io//
 4. **Bin Liu**\*; Yufeng Liu; Zhi Yang; [Fit First, Segment Later: A Flexible Decoupled Framework for Change Point Detection in High Dimensions](/files/decouple.pdf), **Under First-Round Review at Biometrics.** [Supplementary Material](/files/decouple_supplement.pdf)
 5. Zhi Yang; Qilong Ding; **Bin Liu**\*; Yufeng Liu; [Change-Point Detection in Tensor Graphical Models with Multiway Structure](https://arxiv.org/abs/2612.21680), **Under Review by JRSSB.**
 6. Zhi Yang; Xianru Wang; **Bin Liu**; Yufeng Liu\*; [Structural Break Estimation and Inference in Temporally Dependent High-Dimensional Dynamic Networks](/files/DP_Graph_liu-0810.pdf), **Under First-Round Review at JBES.** [Supplementary Material](/files/DP_Graph_supplement.pdf)
-7. **Bin Liu***; Yufeng Liu; Zhiqiang Liu; Liwen Zhang; [Robust Changepoint Detection for Low-Rank Matrix Models under Heavy-Tailed Noise](https://liubin0145.github.io//files/low_rank_heavy.pdf), **Under Review.** (With Zhiqiang Liu, Yufeng Liu and Liwen Zhang)
+7. Zhiqiang Liu; Liwen Zhang; **Bin Liu**\*; Yufeng Liu; [Robust and Efficient Dynamic Low-Rank Matrix Recovery under Heavy-Tailed Noise](/files/low_rank_heavy.pdf), **Under First-Round Review at Statistica Sinica.** [Supplementary Material](/files/low_rank_heavy_supplement.pdf)
 8. Xiranru Wang; **Bin Liu**; [A Fast Two-Stage Algorithm for Multiple Changepoint Detection With General Segment-Wise Losses](https://liubin0145.github.io//files/geneal_loss.pdf),**Under Review by Stat.**
 9. Qilong Ding; **Bin Liu**;   [Efficient Multiple Change Point Detection in
 Time-varying Markov Random Fields](https://liubin0145.github.io//files/markov.pdf), **Under Review by CSDA.**

@@ -4,39 +4,38 @@ collection: publications
 permalink: /publication/2009-10-01-paper-title-number-1
 ---
 
-**Published papers** (*denotes the corresponding author)
-1. **Bin Liu**; Zhengling Qi; Xinsheng Zhang; Yufeng Liu*; [Change point detection for high
+**Published and Accepted Papers** (*denotes the corresponding author)
+1. Xianru Wang; Zhi Yang; **Bin Liu**\*; Yufeng Liu; [Efficient Oracle-based Estimation and Inference for Multiple Change Points in High-Dimensional Gaussian Graphical Models](https://www3.stat.sinica.edu.tw/ss_newpaper/SS-2025-0435_na.pdf), **Statistica Sinica**, accepted. [DOI](https://doi.org/10.5705/ss.202025.0435)
+2. **Bin Liu**; Zhengling Qi; Xinsheng Zhang; Yufeng Liu*; [Change point detection for high
 dimensional linear models: a general tail-adaptive approach](https://www3.stat.sinica.edu.tw/ss_newpaper/SS-2023-0337_na.pdf), **Statistica Sinica**, 2026, 36(4): 1-40.
-2. **Bin Liu**; Xinsheng Zhang; Yufeng Liu*; [Simultaneous change point detection and identification for high dimensional linear models](https://www3.stat.sinica.edu.tw/ss_newpaper/SS-2023-0212_na.pdf), **Statistica Sinica**,2026,36(2), 1-40.
-3. Xianru Wang; **Bin Liu***; Xinsheng Zhang; Yufeng Liu; [Efficient multiple change point detection and localization for high-dimensional quantile regression with heteroscedasticity](https://www.tandfonline.com/doi/full/10.1080/01621459.2024.2392903), **Journal of the American Statistical Association**,2025,120(550): 976-989. 
-4. Zhi Yang, Liwen Zhang, Siyu Sun,**Bin Liu***; [Robust Change Point Detection for High-dimensional Linear Models with Tolerance for Heavy Tails](https://onlinelibrary.wiley.com/doi/abs/10.1002/cjs.11826). **The Canadian Journal of Statistics**, 2025, 53(1): 1-20.
-5. Haixu Ma, Zhuoyu Shi, Minjeong Kim, Bin Liu, Patrick J. Smith, Yufeng Liu, Guorong Wu; [Disentangling Sex-Dependent Effects of APOE on Diverse Trajectories of Cognitive Decline in Alzheimer's Disease](https://www.sciencedirect.com/science/article/pii/S1053811924001046)，**NeuroImage**, 2024(292): 120609.
-6. Xianru Wang; **Bin Liu***; Xinsheng Zhang; Yufeng Liu; [Efficient change point detection for high dimensional generalized linear models](https://doi.org/10.1002/cjs.11721), **The Canadian Journal of Statistics**, 2023, 51(2): 569-629.  
-7.  Xianru Wang; **Bin Liu***; Xinsheng Zhang; [A computationally efficient and flexible algorithm for high dimensional mean and covariance matrix change point models](https://link.springer.com/article/10.1007/s42952-022-00183-3), **Journal of the Korean Statistical Society**, 2022, 51: 1216-1246.   
-8. **Bin Liu**; Xinsheng Zhang; Yufeng Liu*; [High dimensional change point inference: Recent developments and extensions](https://www.sciencedirect.com/science/article/abs/pii/S0047259X21001111), **Journal of Multivariate Analysis**, 2022, 188: 1-20.
-9. **Bin Liu**; Xinsheng Zhang; Yufeng Liu*; [Simultaneous change point inference and structure recovery for high dimensional Gaussian Graphical Models](https://www.jmlr.org/papers/volume22/20-327/20-327.pdf), **Journal of Machine Learning Research**, 2021, 22: 1-62.
-10. **Bin Liu**; Cheng Zhou; Xinsheng Zhang; Yufeng Liu*; [A unified data-adaptive framework for high dimensional change point detection](https://academic.oup.com/jrsssb/article/82/4/933/7056009?login=false), **Journal of the Royal Statistical Society Series B- Statistical Methodology**, 2020, 82(4): 933-963. 
-11. **Bin Liu**; Cheng Zhou*; Xinsheng Zhang; [A tail adaptive approach for change point detection](https://www.sciencedirect.com/science/article/pii/S0047259X18302100), **Journal of Multivariate Analysis**, 2019, 169: 33-48.
-12. Mingjuan Zhang; Cheng Zhou; Yong He*; **Bin Liu**; [Data-adaptive test for high-dimensional multivariate analysis of variance problem](https://doi.org/10.1111/anzs.12246), **Australian & New Zealand Journal of Statistics**, 2018, 60: 447-470.
-13. Yong He; Xinsheng Zhang; Jiadong Ji; **Bin Liu***; [Joint estimation of multiple high-dimensional Gaussian copula graphical models](https://doi.org/10.1111/anzs.12198), **Australian & New Zealand Journal of Statistics**, 2017, 59: 289-310.
+3. **Bin Liu**; Xinsheng Zhang; Yufeng Liu*; [Simultaneous change point detection and identification for high dimensional linear models](https://www3.stat.sinica.edu.tw/ss_newpaper/SS-2023-0212_na.pdf), **Statistica Sinica**,2026,36(2), 1-40.
+4. Xianru Wang; **Bin Liu***; Xinsheng Zhang; Yufeng Liu; [Efficient multiple change point detection and localization for high-dimensional quantile regression with heteroscedasticity](https://www.tandfonline.com/doi/full/10.1080/01621459.2024.2392903), **Journal of the American Statistical Association**,2025,120(550): 976-989. 
+5. Zhi Yang, Liwen Zhang, Siyu Sun,**Bin Liu***; [Robust Change Point Detection for High-dimensional Linear Models with Tolerance for Heavy Tails](https://onlinelibrary.wiley.com/doi/abs/10.1002/cjs.11826). **The Canadian Journal of Statistics**, 2025, 53(1): 1-20.
+6. Haixu Ma, Zhuoyu Shi, Minjeong Kim, Bin Liu, Patrick J. Smith, Yufeng Liu, Guorong Wu; [Disentangling Sex-Dependent Effects of APOE on Diverse Trajectories of Cognitive Decline in Alzheimer's Disease](https://www.sciencedirect.com/science/article/pii/S1053811924001046)，**NeuroImage**, 2024(292): 120609.
+7. Xianru Wang; **Bin Liu***; Xinsheng Zhang; Yufeng Liu; [Efficient change point detection for high dimensional generalized linear models](https://doi.org/10.1002/cjs.11721), **The Canadian Journal of Statistics**, 2023, 51(2): 569-629.  
+8.  Xianru Wang; **Bin Liu***; Xinsheng Zhang; [A computationally efficient and flexible algorithm for high dimensional mean and covariance matrix change point models](https://link.springer.com/article/10.1007/s42952-022-00183-3), **Journal of the Korean Statistical Society**, 2022, 51: 1216-1246.   
+9. **Bin Liu**; Xinsheng Zhang; Yufeng Liu*; [High dimensional change point inference: Recent developments and extensions](https://www.sciencedirect.com/science/article/abs/pii/S0047259X21001111), **Journal of Multivariate Analysis**, 2022, 188: 1-20.
+10. **Bin Liu**; Xinsheng Zhang; Yufeng Liu*; [Simultaneous change point inference and structure recovery for high dimensional Gaussian Graphical Models](https://www.jmlr.org/papers/volume22/20-327/20-327.pdf), **Journal of Machine Learning Research**, 2021, 22: 1-62.
+11. **Bin Liu**; Cheng Zhou; Xinsheng Zhang; Yufeng Liu*; [A unified data-adaptive framework for high dimensional change point detection](https://academic.oup.com/jrsssb/article/82/4/933/7056009?login=false), **Journal of the Royal Statistical Society Series B- Statistical Methodology**, 2020, 82(4): 933-963. 
+12. **Bin Liu**; Cheng Zhou*; Xinsheng Zhang; [A tail adaptive approach for change point detection](https://www.sciencedirect.com/science/article/pii/S0047259X18302100), **Journal of Multivariate Analysis**, 2019, 169: 33-48.
+13. Mingjuan Zhang; Cheng Zhou; Yong He*; **Bin Liu**; [Data-adaptive test for high-dimensional multivariate analysis of variance problem](https://doi.org/10.1111/anzs.12246), **Australian & New Zealand Journal of Statistics**, 2018, 60: 447-470.
+14. Yong He; Xinsheng Zhang; Jiadong Ji; **Bin Liu***; [Joint estimation of multiple high-dimensional Gaussian copula graphical models](https://doi.org/10.1111/anzs.12198), **Australian & New Zealand Journal of Statistics**, 2017, 59: 289-310.
   
 **Submitted Papers**
 1. **Bin Liu**;  Yufeng Liu*; [A General U-Statistic Framework for High-Dimensional Multiple Change-Point Analysis](/files/general_U.pdf), **Under Revision by Biometrics.** [Supplementary Material](/files/general_U_supplement.pdf)
-2. Xianru Wang; **Bin Liu***; Xinsheng Zhang; Yufeng Liu; [Efficient Oracle-based Estimation and Inference for Multiple
-Change Points in High-Dimensional Gaussian Graphical Models under Temporal Dependence](https://liubin0145.github.io//files/graph_multi.pdf), **Under Revision by Statistica Sinica.**
-3.  **Bin Liu***; Yufeng Liu; Zhiqiang Liu; Liwen Zhang; [OPTIMIZED ACCELERATED ALGORITHMS FOR LARGE-SCALE
+2.  **Bin Liu***; Yufeng Liu; Zhiqiang Liu; Liwen Zhang; [OPTIMIZED ACCELERATED ALGORITHMS FOR LARGE-SCALE
 DYNAMIC LOW-RANK MATRIX RECOVERY](https://liubin0145.github.io//files/low_rank.pdf), **Under Revision by JASA.**
-4.  **Bin Liu***; Yufeng Liu; Zhiyang; Liwen Zhang; [Fit First and Detect Later: A Unified Decoupled
+3.  **Bin Liu***; Yufeng Liu; Zhiyang; Liwen Zhang; [Fit First and Detect Later: A Unified Decoupled
 Framework for Change Detection in High Dimensions](https://liubin0145.github.io//files/decouple.pdf), **Under Review by JMLR.**
-5.  Zhiyang; Qilong Ding; **Bin Liu***; Yufeng Liu; ; [Change-Point Detection in Tensor Graphical Models
+4.  Zhiyang; Qilong Ding; **Bin Liu***; Yufeng Liu; ; [Change-Point Detection in Tensor Graphical Models
 with Multiway Structure](https://liubin0145.github.io//files/DTGGM-main-liu-0802.pdf), **Under Review by JASA.**
-6. Zhiyang; Xianru Wang; **Bin Liu**;Yufeng Liu [Structural Break Estimation and Inference in Temporally
+5. Zhiyang; Xianru Wang; **Bin Liu**;Yufeng Liu [Structural Break Estimation and Inference in Temporally
 Dependent High-Dimensional Dynamic Networks](https://liubin0145.github.io//files/DP_Graph_liu-0810.pdf),**Under Review by Joe.**
-7. **Bin Liu***; Yufeng Liu; Zhiqiang Liu; Liwen Zhang; [Robust Changepoint Detection for Low-Rank Matrix Models under Heavy-Tailed Noise](https://liubin0145.github.io//files/low_rank_heavy.pdf), **Under Review.** (With Zhiqiang Liu, Yufeng Liu and Liwen Zhang)
-8. Zhiyang; Zhiqiang Liu; Liwen Zhang; **Bin Liu**; [Split and Merge (SaM): Efficient Change-Point Detection with
+6. **Bin Liu***; Yufeng Liu; Zhiqiang Liu; Liwen Zhang; [Robust Changepoint Detection for Low-Rank Matrix Models under Heavy-Tailed Noise](https://liubin0145.github.io//files/low_rank_heavy.pdf), **Under Review.** (With Zhiqiang Liu, Yufeng Liu and Liwen Zhang)
+7. Zhiyang; Zhiqiang Liu; Liwen Zhang; **Bin Liu**; [Split and Merge (SaM): Efficient Change-Point Detection with
 Additive Computational Cost in Low-Rank Matrices](https://liubin0145.github.io//files/sam.pdf), **Under Review by Statistica Sinica.**
-9. Xiranru Wang; **Bin Liu**; [A Fast Two-Stage Algorithm for Multiple Changepoint Detection With General Segment-Wise Losses](https://liubin0145.github.io//files/geneal_loss.pdf),**Under Review by Stat.**
-10. Qilong Ding; **Bin Liu**;   [Efficient Multiple Change Point Detection in
+8. Xiranru Wang; **Bin Liu**; [A Fast Two-Stage Algorithm for Multiple Changepoint Detection With General Segment-Wise Losses](https://liubin0145.github.io//files/geneal_loss.pdf),**Under Review by Stat.**
+9. Qilong Ding; **Bin Liu**;   [Efficient Multiple Change Point Detection in
 Time-varying Markov Random Fields](https://liubin0145.github.io//files/markov.pdf), **Under Review by CSDA.**
   
   

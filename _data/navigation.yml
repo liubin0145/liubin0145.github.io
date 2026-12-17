@@ -1,23 +1,11 @@
-# main links links
 main:
+  - title: "Research"
+    url: /#current-research
   - title: "Publications"
     url: /publications/
-
- # - title: "Talks"
- #   url: /talks/    
-
+  - title: "For Students"
+    url: /#for-students
   - title: "Teaching"
-    url: /teaching/    
-    
-#不需要显示Portfolio页面，将它注释掉   
-#  - title: "Portfolio"
-#    url: /portfolio/
-        
-  - title: "Blog Posts"
-    url: /year-archive/
-    
+    url: /teaching/
   - title: "CV"
     url: /cv/
-    
-#  - title: "Guide"
-#    url: /markdown/

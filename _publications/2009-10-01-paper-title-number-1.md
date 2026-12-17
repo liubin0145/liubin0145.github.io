@@ -1,6 +1,7 @@
 ---
 title: "Paper Title Number 11"
 collection: publications
+excerpt_separator: "<!-- end-publications -->"
 permalink: /publication/2009-10-01-paper-title-number-1
 ---
 
@@ -51,4 +52,4 @@ Time-varying Markov Random Fields](https://liubin0145.github.io//files/markov.pd
 5. MOSAIC-TG: Change-Point Detection in Tensor Graphical Models with Smoothly and Abruptly Evolving Model,**Working paper** .
 6. MOSAIC: Mode-Selective Detection of Partially Shared Change Points in Tensor Graphical Models，**Working paper** .
 
-
+<!-- end-publications -->

@@ -90,12 +90,26 @@ redirect_from:
       </figure>
     </article>
 
-    <article class="research-home__case">
-      <div class="research-home__case-text">
-        <h3>Do countries and products change together in China’s import network?</h3>
-        <p>We used China’s annual import data from 1995 to 2024 to trace changes in two networks: one linking source countries and one linking product categories.</p>
+    <article class="research-home__case" id="tensor-networks">
+      <div class="research-home__case-text research-home__case-wide">
+        <h3>When do networks change across the modes of a tensor?</h3>
+        <p>Our dynamic tensor graphical model tracks a separate dependence network for each dimension of the data, whether each observation is a two-way matrix or a higher-order tensor. Change points can be shared across modes or occur at different times.</p>
         <p class="research-home__links">
-          <a href="https://arxiv.org/html/2612.21680v1#S7">Paper and data analysis</a>
+          <a href="https://arxiv.org/abs/2612.21680">Tensor graphical models paper</a>
+        </p>
+      </div>
+      <figure class="research-home__figure research-home__case-wide research-home__figure--method">
+        <a href="https://arxiv.org/pdf/2612.21680v1#page=4" aria-label="Open Figure 1 in the tensor graphical models paper">
+          <img src="{{ '/images/research/tensor-mode-change-points.png' | relative_url }}" width="1350" height="666" loading="lazy"
+            alt="Three networks along different modes of a tensor change at separate time points, creating four joint regimes">
+        </a>
+        <figcaption>Figure 1 from the paper’s introduction. Each of the three tensor modes changes at a different time.</figcaption>
+      </figure>
+      <div class="research-home__case-text">
+        <h4>China’s import networks</h4>
+        <p>In the trade application, each year is a country-by-product matrix. The method tracks changes separately in the networks linking source countries and product categories.</p>
+        <p class="research-home__links">
+          <a href="https://arxiv.org/html/2612.21680v1#S7">Read the trade data analysis</a>
         </p>
       </div>
       <figure class="research-home__figure">

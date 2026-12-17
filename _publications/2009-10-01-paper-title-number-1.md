@@ -28,8 +28,7 @@ dimensional linear models: a general tail-adaptive approach](https://www3.stat.s
 3. Zhiyang; Zhiqiang Liu; Liwen Zhang; **Bin Liu**; [Split and Merge (SaM): Efficient Change-Point Detection with
 Additive Computational Cost in Low-Rank Matrices](https://liubin0145.github.io//files/sam.pdf), **Under Major Revision by Statistica Sinica.**
 4. **Bin Liu**\*; Yufeng Liu; Zhi Yang; [Fit First, Segment Later: A Flexible Decoupled Framework for Change Point Detection in High Dimensions](/files/decouple.pdf), **Under First-Round Review at Biometrics.** [Supplementary Material](/files/decouple_supplement.pdf)
-5.  Zhiyang; Qilong Ding; **Bin Liu***; Yufeng Liu; ; [Change-Point Detection in Tensor Graphical Models
-with Multiway Structure](https://liubin0145.github.io//files/DTGGM-main-liu-0802.pdf), **Under Review by JASA.**
+5. Zhi Yang; Qilong Ding; **Bin Liu**\*; Yufeng Liu; [Change-Point Detection in Tensor Graphical Models with Multiway Structure](https://arxiv.org/abs/2612.21680), **Under Review by JRSSB.**
 6. Zhiyang; Xianru Wang; **Bin Liu**;Yufeng Liu [Structural Break Estimation and Inference in Temporally
 Dependent High-Dimensional Dynamic Networks](https://liubin0145.github.io//files/DP_Graph_liu-0810.pdf),**Under Review by Joe.**
 7. **Bin Liu***; Yufeng Liu; Zhiqiang Liu; Liwen Zhang; [Robust Changepoint Detection for Low-Rank Matrix Models under Heavy-Tailed Noise](https://liubin0145.github.io//files/low_rank_heavy.pdf), **Under Review.** (With Zhiqiang Liu, Yufeng Liu and Liwen Zhang)

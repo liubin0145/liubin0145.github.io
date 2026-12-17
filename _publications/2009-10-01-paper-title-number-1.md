@@ -40,7 +40,7 @@ Time-varying Markov Random Fields](https://liubin0145.github.io//files/markov.pd
 **Working Papers**
 1. Structured Change-Point Detection for Matrix Quantile Regression under Low-Rank and Sparse Constraints, **Working paper** (With Zhiqiang Liu and Yufeng Liu)
 2. Bayesian Asynchronous Segmentation in High Dimensions，**Working paper** (With Qina Xie and Juan Shen)
-3. Refine Before You Select: Pathwise Global Refinement for Multiple Change-Point Models，**Working paper** (With Xianru Wang and Yufeng Liu)
+3. Refine Before You Select: Pathwise Global Refinement for Multiple Change-Point Models，**To Be Submitted** (With Xianru Wang and Yufeng Liu)
 4. TransGCP: Transfer Learning for Change-Point Estimation in High-Dimensional Precision Matrices，**Working paper** .
 5. MOSAIC-TG: Change-Point Detection in Tensor Graphical Models with Smoothly and Abruptly Evolving Model,**Working paper** .
 6. MOSAIC: Mode-Selective Detection of Partially Shared Change Points in Tensor Graphical Models，**Working paper** .

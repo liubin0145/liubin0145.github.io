@@ -169,6 +169,7 @@
 }
 
 .research-home__featured {
+  scroll-margin-top: 5rem;
   display: grid;
   grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
   align-items: center;

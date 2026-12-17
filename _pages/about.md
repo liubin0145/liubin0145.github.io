@@ -56,6 +56,7 @@ redirect_from:
         <p>Model predictions may arrive immediately, while human labels take days. Can those predictions flag a change sooner? Inspired by prediction-powered inference (PPI), I am exploring how to calibrate an online detector with a smaller stream of delayed, trusted labels while controlling false alarms.</p>
         <div class="research-home__links">
           <a href="https://arxiv.org/abs/2301.09633">Background on prediction-powered inference</a>
+          <a href="#network-informed-detection">See the NetACD industry example</a>
         </div>
       </article>
       <article class="research-home__direction">
@@ -68,6 +69,24 @@ redirect_from:
         <p class="research-home__links"><a href="#algorithm-scalability">See how runtime scales</a></p>
       </article>
     </div>
+
+    <article class="research-home__featured" id="network-informed-detection" aria-labelledby="netacd-title">
+      <div>
+        <h3 id="netacd-title">Can a network help detect changes in related time series?</h3>
+        <p><strong>NetACD</strong> uses a supplied network as auxiliary information to estimate which series take part in a shared event. The Bayesian model allows related series to change at different times and learns how much to rely on the network for each event.</p>
+        <p>In the Fama–French 49 Industry Portfolios, NetACD identified changes in five connected industries, including hardware and software, in June and July 1995 around the Windows 95 product cycle.</p>
+        <div class="research-home__links">
+          <a href="https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/det_49_ind_port.html">About the 49 Industry Portfolios</a>
+        </div>
+      </div>
+      <figure class="research-home__figure">
+        <a href="{{ '/images/research/netacd-industry-portfolios.png' | relative_url }}" aria-label="Open the full-size NetACD industry portfolios figure">
+          <img src="{{ '/images/research/netacd-industry-portfolios.png' | relative_url }}" width="1437" height="630" loading="lazy"
+            alt="Industry return series with estimated change points in June and July 1995, alongside the network linking participating industries">
+        </a>
+        <figcaption>Figure 1 from the working paper <em>NetACD: Network-informed Adaptive Change-Point Detection</em>.</figcaption>
+      </figure>
+    </article>
 
     <section class="research-home__scaling" id="algorithm-scalability" aria-labelledby="scalability-title">
       <h3 id="scalability-title">How does runtime scale? <span lang="zh-Hans">计算可扩展性</span></h3>

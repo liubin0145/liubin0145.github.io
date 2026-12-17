@@ -22,19 +22,25 @@ dimensional linear models: a general tail-adaptive approach](https://www3.stat.s
 14. Mingjuan Zhang; Cheng Zhou; Yong He*; **Bin Liu**; [Data-adaptive test for high-dimensional multivariate analysis of variance problem](https://doi.org/10.1111/anzs.12246), **Australian & New Zealand Journal of Statistics**, 2018, 60: 447-470.
 15. Yong He; Xinsheng Zhang; Jiadong Ji; **Bin Liu***; [Joint estimation of multiple high-dimensional Gaussian copula graphical models](https://doi.org/10.1111/anzs.12198), **Australian & New Zealand Journal of Statistics**, 2017, 59: 289-310.
   
-**Submitted Papers**
+## Submitted Papers
+
+### Under Revision
+
 1. **Bin Liu**;  Yufeng Liu*; [A General U-Statistic Framework for High-Dimensional Multiple Change-Point Analysis](/files/general_U.pdf), **Under Revision by Biometrics.** [Supplementary Material](/files/general_U_supplement.pdf)
 2. Zhiqiang Liu; Liwen Zhang; **Bin Liu**\*; Yufeng Liu; [Optimized Accelerated Algorithms for Large-Scale Dynamic Low-Rank Matrix Recovery](/files/low_rank.pdf), **Under Major Revision by JASA.** [Supplementary Material](/files/low_rank_supplement.pdf)
 3. Zhiyang; Zhiqiang Liu; Liwen Zhang; **Bin Liu**; [Split and Merge (SaM): Efficient Change-Point Detection with
 Additive Computational Cost in Low-Rank Matrices](https://liubin0145.github.io//files/sam.pdf), **Under Major Revision by Statistica Sinica.**
-4. **Bin Liu**\*; Yufeng Liu; Zhi Yang; [Fit First, Segment Later: A Flexible Decoupled Framework for Change Point Detection in High Dimensions](/files/decouple.pdf), **Under First-Round Review at Biometrics.** [Supplementary Material](/files/decouple_supplement.pdf)
-5. Zhi Yang; Qilong Ding; **Bin Liu**\*; Yufeng Liu; [Change-Point Detection in Tensor Graphical Models with Multiway Structure](https://arxiv.org/abs/2612.21680), **Under Review by JRSSB.**
-6. Zhi Yang; Xianru Wang; **Bin Liu**; Yufeng Liu\*; [Structural Break Estimation and Inference in Temporally Dependent High-Dimensional Dynamic Networks](/files/DP_Graph_liu-0810.pdf), **Under First-Round Review at JBES.** [Supplementary Material](/files/DP_Graph_supplement.pdf)
-7. Zhiqiang Liu; Liwen Zhang; **Bin Liu**\*; Yufeng Liu; [Robust and Efficient Dynamic Low-Rank Matrix Recovery under Heavy-Tailed Noise](/files/low_rank_heavy.pdf), **Under First-Round Review at Statistica Sinica.** [Supplementary Material](/files/low_rank_heavy_supplement.pdf)
-8. Xiranru Wang; **Bin Liu**; [A Fast Two-Stage Algorithm for Multiple Changepoint Detection With General Segment-Wise Losses](https://liubin0145.github.io//files/geneal_loss.pdf),**Under Review by Stat.**
-9. Qilong Ding; **Bin Liu**;   [Efficient Multiple Change Point Detection in
+
+### Under Review
+
+1. **Bin Liu**\*; Yufeng Liu; Zhi Yang; [Fit First, Segment Later: A Flexible Decoupled Framework for Change Point Detection in High Dimensions](/files/decouple.pdf), **Under First-Round Review at Biometrics.** [Supplementary Material](/files/decouple_supplement.pdf)
+2. Zhi Yang; Qilong Ding; **Bin Liu**\*; Yufeng Liu; [Change-Point Detection in Tensor Graphical Models with Multiway Structure](https://arxiv.org/abs/2612.21680), **Under Review by JRSSB.**
+3. Zhi Yang; Xianru Wang; **Bin Liu**; Yufeng Liu\*; [Structural Break Estimation and Inference in Temporally Dependent High-Dimensional Dynamic Networks](/files/DP_Graph_liu-0810.pdf), **Under First-Round Review at JBES.** [Supplementary Material](/files/DP_Graph_supplement.pdf)
+4. Zhiqiang Liu; Liwen Zhang; **Bin Liu**\*; Yufeng Liu; [Robust and Efficient Dynamic Low-Rank Matrix Recovery under Heavy-Tailed Noise](/files/low_rank_heavy.pdf), **Under First-Round Review at Statistica Sinica.** [Supplementary Material](/files/low_rank_heavy_supplement.pdf)
+5. Xiranru Wang; **Bin Liu**; [A Fast Two-Stage Algorithm for Multiple Changepoint Detection With General Segment-Wise Losses](https://liubin0145.github.io//files/geneal_loss.pdf),**Under Review by Stat.**
+6. Qilong Ding; **Bin Liu**;   [Efficient Multiple Change Point Detection in
 Time-varying Markov Random Fields](https://liubin0145.github.io//files/markov.pdf), **Under Review by CSDA.**
-10. **Bin Liu**\*; Zhiqiang Liu; [Change-point detection at scale in low-rank multiresponse regression](/files/low_rank_multiresponse.pdf), **Under Review by JMVA.** [Supplementary Material](/files/low_rank_multiresponse_supplement.pdf)
+7. **Bin Liu**\*; Zhiqiang Liu; [Change-point detection at scale in low-rank multiresponse regression](/files/low_rank_multiresponse.pdf), **Under Review by JMVA.** [Supplementary Material](/files/low_rank_multiresponse_supplement.pdf)
   
   
 **Working Papers**

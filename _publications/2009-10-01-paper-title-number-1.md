@@ -23,8 +23,7 @@ dimensional linear models: a general tail-adaptive approach](https://www3.stat.s
   
 **Submitted Papers**
 1. **Bin Liu**;  Yufeng Liu*; [A General U-Statistic Framework for High-Dimensional Multiple Change-Point Analysis](/files/general_U.pdf), **Under Revision by Biometrics.** [Supplementary Material](/files/general_U_supplement.pdf)
-2.  **Bin Liu***; Yufeng Liu; Zhiqiang Liu; Liwen Zhang; [OPTIMIZED ACCELERATED ALGORITHMS FOR LARGE-SCALE
-DYNAMIC LOW-RANK MATRIX RECOVERY](https://liubin0145.github.io//files/low_rank.pdf), **Under Revision by JASA.**
+2. Zhiqiang Liu; Liwen Zhang; **Bin Liu**\*; Yufeng Liu; [Optimized Accelerated Algorithms for Large-Scale Dynamic Low-Rank Matrix Recovery](/files/low_rank.pdf), **Under Major Revision by JASA.** [Supplementary Material](/files/low_rank_supplement.pdf)
 3.  **Bin Liu***; Yufeng Liu; Zhiyang; Liwen Zhang; [Fit First and Detect Later: A Unified Decoupled
 Framework for Change Detection in High Dimensions](https://liubin0145.github.io//files/decouple.pdf), **Under Review by JMLR.**
 4.  Zhiyang; Qilong Ding; **Bin Liu***; Yufeng Liu; ; [Change-Point Detection in Tensor Graphical Models

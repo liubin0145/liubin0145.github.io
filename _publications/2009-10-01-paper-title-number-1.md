@@ -34,15 +34,15 @@ Additive Computational Cost in Low-Rank Matrices](https://liubin0145.github.io//
 8. Xiranru Wang; **Bin Liu**; [A Fast Two-Stage Algorithm for Multiple Changepoint Detection With General Segment-Wise Losses](https://liubin0145.github.io//files/geneal_loss.pdf),**Under Review by Stat.**
 9. Qilong Ding; **Bin Liu**;   [Efficient Multiple Change Point Detection in
 Time-varying Markov Random Fields](https://liubin0145.github.io//files/markov.pdf), **Under Review by CSDA.**
+10. **Bin Liu**\*; Zhiqiang Liu; [Change-point detection at scale in low-rank multiresponse regression](/files/low_rank_multiresponse.pdf), **Under Review by JMVA.** [Supplementary Material](/files/low_rank_multiresponse_supplement.pdf)
   
   
 **Working Papers**
 1. Structured Change-Point Detection for Matrix Quantile Regression under Low-Rank and Sparse Constraints, **Working paper** (With Zhiqiang Liu and Yufeng Liu)
 2. Bayesian Asynchronous Segmentation in High Dimensions，**Working paper** (With Qina Xie and Juan Shen)
-3. FALCON: Fast Change-Point Detection for High-Dimensional Approximately Low-Rank Models，**Working paper** (With Zhiqiang Liu and Yufeng Liu)
-4. Refine Before You Select: Pathwise Global Refinement for Multiple Change-Point Models，**Working paper** (With Xianru Wang and Yufeng Liu)
-5. TransGCP: Transfer Learning for Change-Point Estimation in High-Dimensional Precision Matrices，**Working paper** .
-6. MOSAIC-TG: Change-Point Detection in Tensor Graphical Models with Smoothly and Abruptly Evolving Model,**Working paper** .
-7. MOSAIC: Mode-Selective Detection of Partially Shared Change Points in Tensor Graphical Models，**Working paper** .
+3. Refine Before You Select: Pathwise Global Refinement for Multiple Change-Point Models，**Working paper** (With Xianru Wang and Yufeng Liu)
+4. TransGCP: Transfer Learning for Change-Point Estimation in High-Dimensional Precision Matrices，**Working paper** .
+5. MOSAIC-TG: Change-Point Detection in Tensor Graphical Models with Smoothly and Abruptly Evolving Model,**Working paper** .
+6. MOSAIC: Mode-Selective Detection of Partially Shared Change Points in Tensor Graphical Models，**Working paper** .
 
 
